@@ -1,0 +1,82 @@
+/* Starter Gear Co. - custom styles on top of Bootstrap */
+
+/* Colors used across the site */
+:root {
+  --ink: #17324d;
+  --track: #c2410c;
+  --track-dark: #9a3412;
+  --chalk: #f5f7f8;
+  --grass: #2f6f4e;
+}
+
+body {
+  background: var(--chalk);
+  color: var(--ink);
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+h1, h2, h3, h4 {
+  font-family: "Arial Narrow", "Franklin Gothic Medium", Arial, sans-serif;
+  font-weight: 800;
+}
+img { max-width: 100%; }
+a { color: var(--track-dark); }
+
+/* Visible keyboard focus */
+a:focus-visible, button:focus-visible, .form-control:focus, .form-select:focus {
+  outline: 3px solid var(--track);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+.skip-link {
+  position: absolute; left: -999px; top: 0;
+  background: white; color: var(--ink); padding: .5rem 1rem; z-index: 2000;
+}
+.skip-link:focus { left: 0; }
+
+/* Navigation bar */
+.site-nav { background: var(--ink); }
+.site-nav .navbar-brand { font-weight: 800; }
+.site-nav .nav-link { color: white; }
+.site-nav .nav-link.active { font-weight: 700; border-bottom: 3px solid var(--track); }
+.site-nav a:focus-visible, .site-nav button:focus-visible { outline-color: white; }
+
+/* Hero and page headers: lane lines like a running track */
+.hero, .page-band {
+  background-color: var(--ink);
+  background-image: repeating-linear-gradient(0deg, transparent 0, transparent 46px, rgba(255, 255, 255, .16) 46px, rgba(255, 255, 255, .16) 48px);
+  color: white;
+  border-bottom: 8px solid var(--track);
+}
+.hero h1 { font-size: calc(2rem + 2vw); }
+
+/* Buttons */
+.btn-track { background: var(--track); border: 2px solid var(--track); color: white; font-weight: 700; }
+.btn-track:hover { background: var(--track-dark); border-color: var(--track-dark); color: white; }
+.btn-outline-track { border: 2px solid var(--ink); color: var(--ink); font-weight: 700; }
+.btn-outline-track:hover { background: var(--ink); color: white; }
+
+/* Category chips */
+.cat-chip {
+  display: inline-block; margin: .25rem; padding: .4rem .9rem;
+  border: 2px solid var(--ink); border-radius: 2rem;
+  color: var(--ink); font-weight: 700; text-decoration: none; background: white;
+}
+.cat-chip:hover { background: var(--ink); color: white; }
+
+/* Product cards */
+.gear-card { border: 0; border-top: 5px solid var(--track); border-radius: .25rem; box-shadow: 0 1px 4px lightgray; }
+.gear-card img { height: 130px; object-fit: cover; }
+.price { color: var(--grass); font-weight: 800; }
+.tip-box { background: white; border-left: 5px solid var(--grass); padding: .75rem 1rem; }
+
+/* Tables and accordion */
+.compare-table th { background: white; min-width: 9rem; }
+.accordion-button:not(.collapsed) { background: white; color: var(--ink); font-weight: 700; }
+.plan-card { background: white; border-left: 5px solid var(--track); padding: 1rem 1.25rem; }
+
+/* Footer */
+.site-footer { background: var(--ink); color: white; }
+.site-footer a { color: white; }
+.site-footer a:focus-visible { outline-color: white; }
